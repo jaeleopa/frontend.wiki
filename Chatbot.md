@@ -1,4 +1,4 @@
-Welcome to Chatbot wiki!
+Chatbot links
 
 # Chatbot articles
 
